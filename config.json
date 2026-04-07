@@ -1,0 +1,41 @@
+{
+    "filters": {
+        "category": "",
+        "min_price": 0,
+        "max_price": 100000,
+        "seller_min_rating": 0,
+        "seller_min_reviews": 0,
+        "search_query": ""
+    },
+    "parsing": {
+        "total_ads": 30,
+        "parse_full_description": true,
+        "delay_between_pages": 2,
+        "delay_between_requests": 1.5,
+        "max_retries": 3
+    },
+    "browser": {
+        "headless": true,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "viewport_width": 1920,
+        "viewport_height": 1080
+    },
+    "output": {
+        "csv_file": "kwork_ads.csv",
+        "log_file": "kwork_parser.log",
+        "encoding": "utf-8-sig"
+    },
+    "selectors": {
+        "ad_card": "div.gig-card",
+        "ad_link": "a.gig-link",
+        "ad_title": "h3.gig-title, div.gig-title",
+        "ad_price": "span.price-value, div.gig-price",
+        "seller_rating": "span.seller-rating, div.rating-value",
+        "seller_reviews": "span.reviews-count, div.reviews-count",
+        "ad_category": "span.category-name, a.category-link",
+        "delivery_time": "span.delivery-time, div.delivery-info",
+        "full_description": "div.gig-description, div.description-content",
+        "publish_date": "span.publish-date, time.publish-date",
+        "pagination_next": "a.pagination-next, button.next-page, li.next a"
+    }
+}
